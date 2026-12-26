@@ -1,0 +1,35 @@
+{
+  "clans": {
+    "music": {
+      "presets": [
+        { "name": "Default Red", "from": "#ff3e3e", "to": "#8a0000", "animated": true },
+        { "name": "Sunset", "from": "#ff8a00", "to": "#ff2d55", "animated": true },
+        { "name": "Crimson", "from": "#c0392b", "to": "#4a0000", "animated": false }
+      ]
+    },
+    "NERV": {
+      "presets": [
+        { "name": "NERV Red", "from": "#ff3030", "to": "#000000", "animated": true },
+        { "name": "NERV Orange", "from": "#ff7a00", "to": "#3a0a00", "animated": true }
+      ]
+    },
+    "DEV": {
+      "presets": [
+        { "name": "Gold", "from": "#ffc300", "to": "#ff8336", "animated": true },
+        { "name": "Flat Yellow", "from": "#ffd54a", "to": "#ffd54a", "animated": false }
+      ]
+    },
+    "aim": {
+      "presets": [
+        { "name": "White to Red", "from": "#ffffff", "to": "#fb1f1f", "animated": false },
+        { "name": "Blood", "from": "#ff1f1f", "to": "#3a0000", "animated": true }
+      ]
+    },
+    "vsn": {
+      "presets": [
+        { "name": "Violet", "from": "#8a508d", "to": "#58508d", "animated": true },
+        { "name": "Deep Purple", "from": "#5a2a5e", "to": "#1a0a1e", "animated": true }
+      ]
+    }
+  }
+}
