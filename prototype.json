@@ -1,5 +1,30 @@
 {
-  "music":  { "from": "#000000", "to": "#000000", "animated": false },
-  "meow":  { "from": "#FF69B4", "to": "#FF00FF", "animated": true },
-  "aim":  { "from": "#470101", "to": "#190000", "animated": true }
+  "music": {
+    "state": "active",
+    "flow": "solid",
+    "from": "#000000",
+    "to": "#000000",
+    "animated": false
+  },
+  "meow": {
+    "state": "active",
+    "flow": "gradient",
+    "from": "#FF69B4",
+    "to": "#FF00FF",
+    "animated": true
+  },
+  "aim": {
+    "state": "active",
+    "flow": "gradient",
+    "from": "#470101",
+    "to": "#190000",
+    "animated": true
+  }
+  "flow": {
+    "state": "active",
+    "flow": "0deg",
+    "from": "#FC7F03",
+    "to": "#000000",
+    "animated": false
+  }
 }
