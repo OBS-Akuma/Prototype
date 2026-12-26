@@ -1,0 +1,5 @@
+{
+  "music":  { "from": "#000000", "to": "#000000", "animated": false },
+  "meow":  { "from": "#FF69B4", "to": "#FF00FF", "animated": true },
+  "aim":  { "from": "#470101", "to": "#190000", "animated": true }
+}
